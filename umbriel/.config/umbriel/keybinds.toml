@@ -13,7 +13,7 @@
 "Mod+T" = "spawn ghostty"
 "Mod+Shift+T" = "spawn ghostty --title=floating-terminal --window-height=100 --window-width=100"
 "Mod+R" = "spawn vicinae toggle"
-"Mod+D" = "spawn nemo"
+"Mod+D" = "spawn luciole"
 "Mod+B" = "spawn firefox"
 "Mod+S" = "spawn bash -c \"$TERMINAL -e fish -c fe\""
 
