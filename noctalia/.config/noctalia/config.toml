@@ -9,7 +9,7 @@ community_palette = "Tokyo Night Moon"
 mode = "dark"
 
     [theme.templates]
-    builtin_ids = [ "gtk3", "gtk4", "ghostty", "hyprland", "kcolorscheme", "kitty", "mango", "niri", "qt", "umbriel", "wezterm" ]
+    builtin_ids = [ "gtk3", "gtk4", "ghostty", "hyprland", "kcolorscheme", "kitty", "mango", "niri", "qt", "umbriel", "wezterm", "luciole" ]
     community_ids = [ "micro", "vicinae", "fastfetch", "herdr", "yazi" ]
 
 [wallpaper]
