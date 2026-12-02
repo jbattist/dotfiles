@@ -13,3 +13,6 @@ visual-studio-code-bin
 kiro-ide
 herdr-app-desktop-bin
 luciole-git
+# needed for luciole network browsing
+gvfs 
+gvfs-smb
