@@ -21,13 +21,29 @@ directory = "/home/joe/.local/share/wallpapers"
 
 [shell]
 app_icon_color = "secondary"
-app_icon_colorize = true
+polkit_colorize_icons = true
+screen_time_colorize_icons = true
 settings_show_advanced = true
 font_family = "Inter"
 polkit_agent = true
 
     [shell.greeter_sync]
     auto_sync = true
+
+    [shell.launcher]
+    colorize_icons = true
+
+    [shell.window_switcher]
+    colorize_icons = true
+
+[audio]
+colorize_icons = true
+
+[dock]
+colorize_icons = true
+
+[notification]
+colorize_icons = true
 
 [bar.default]
 background_opacity = 0.6
@@ -155,4 +171,16 @@ type = "yuuto/arch-updater:widget"
 color = "primary"
 
 [widget.tray]
+colorize_icons = true
 drawer = true
+
+[widget.active_window]
+colorize_icons = true
+
+[widget.taskbar]
+colorize_icons = true
+type = "taskbar"
+
+[widget.workspaces]
+colorize_icons = true
+type = "workspaces"
