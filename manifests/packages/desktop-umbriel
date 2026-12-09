@@ -1,0 +1,17 @@
+# Umbriel desktop; choose independently of desktop-niri (or select both)
+umbriel
+xdg-desktop-portal-umbriel
+xdg-desktop-portal-gtk
+jq
+noctalia
+vicinae-bin
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+gst-plugin-pipewire
+libpulse
+xorg-xwayland
+flameshot
+cliphist
+gnome-network-displays
