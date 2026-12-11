@@ -237,6 +237,17 @@ main() {
     # Plasma: Special handling to avoid wiping .config
     install_plasma
 
+    # Default text editor: point common text mime types at the stowed micro
+    # wrapper (ghostty -e micro) so file managers like Luciole open text
+    # files in a terminal editor. The micro desktop entry itself is stowed
+    # with the "micro" package by 1-install-shell.sh; the script below skips
+    # itself if that entry is missing. Gated to the home profile so work
+    # machines keep their IDE-backed defaults.
+    if [ "$MACHINE" = "home" ]; then
+        log "Setting default text editor (home profile)..."
+        "$repo_root/scripts/set-default-editor.sh"
+    fi
+
     # System service state is managed by manifests/services and applied from
     # 2-install-pkgs.sh. User-unit overrides are stowed above with dotfiles.
 

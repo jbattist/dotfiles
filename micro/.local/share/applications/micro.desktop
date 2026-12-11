@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Micro
+GenericName=Text Editor
+Comment=Edit text files in a terminal
+Icon=micro
+# User-level override of the system micro.desktop: Terminal=true entries
+# cannot be launched by file managers without xdg-terminal-exec, so wrap
+# micro in ghostty directly and mark the entry as a normal GUI launch.
+Exec=ghostty -e micro %F
+Terminal=false
+StartupNotify=false
+Categories=Utility;TextEditor;Development;
+Keywords=text;editor;syntax;terminal;
+MimeType=text/plain;text/markdown;application/json;application/x-yaml;text/x-yaml;text/x-toml;text/x-lua;text/x-chdr;text/x-csrc;text/x-c++hdr;text/x-c++src;text/x-java;text/x-dsrc;text/x-pascal;text/x-perl;text/x-python;application/x-php;application/x-httpd-php3;application/x-httpd-php4;application/x-httpd-php5;application/xml;text/html;text/css;text/x-sql;text/x-diff;application/x-shellscript;
