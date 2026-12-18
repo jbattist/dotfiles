@@ -1,5 +1,7 @@
 # Umbriel local theme overlay — created per-machine by copying a file from themes/
 umbriel/.config/umbriel/theme.toml
+# Local output state may contain monitor serial numbers.
+umbriel/.config/umbriel/outputs.toml
 
 # Noctalia runtime state — regenerated automatically on theme/color changes
 noctalia/.config/noctalia/colors.json

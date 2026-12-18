@@ -1,0 +1,177 @@
+# Copy only confirmed blocks to ~/.config/umbriel-displays/outputs.toml (private).
+# Replace every occurrence of the placeholder with the Config name from umbriel outputs.
+# match.output is an anchored regex: escape any regex metacharacters and TOML backslashes.
+# Use preferred modes. The workspace rules cover Mod+1..9 without creating workspaces.
+# Keep machine.toml for autostart, touchpad, app rules and unmatched workspace defaults.
+# The legacy output-*.toml files describe ports, not identities. Do not copy over output.toml.
+# Without a match the host's connector and machine defaults still apply.
+# For new laptop panels, capture their own identities and scale before adding rules.
+# Verify: umbriel config validate; umbriel outputs; umbriel color. Test with new windows.
+
+# Home ASUS
+[output."HOME DISPLAY SERIAL"]
+scale = 1.5
+hdr = "on"
+layout.scrolling.default_extent_fraction = 0.5
+
+[[window_rule]]
+match.output = "^HOME DISPLAY SERIAL$"
+match.app_id = "^(com\\.mitchellh\\.ghostty|org\\.wezfurlong\\.wezterm|wezterm|kitty)$"
+default_scrolling_extent = 0.3333
+
+[[workspace]]
+index = 1
+output = "HOME DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 2
+output = "HOME DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 3
+output = "HOME DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 4
+output = "HOME DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 5
+output = "HOME DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 6
+output = "HOME DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 7
+output = "HOME DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 8
+output = "HOME DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 9
+output = "HOME DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+# Office Samsung
+[output."OFFICE DISPLAY SERIAL"]
+scale = 1.0
+hdr = "off"
+layout.scrolling.default_extent_fraction = 0.25
+
+[[window_rule]]
+match.output = "^OFFICE DISPLAY SERIAL$"
+match.app_id = "^(com\\.mitchellh\\.ghostty|org\\.wezfurlong\\.wezterm|wezterm|kitty)$"
+default_scrolling_extent = 0.2
+
+[[workspace]]
+index = 1
+output = "OFFICE DISPLAY SERIAL"
+layout.extent_presets = [0.2, 0.25, 0.3333, 0.5]
+
+[[workspace]]
+index = 2
+output = "OFFICE DISPLAY SERIAL"
+layout.extent_presets = [0.2, 0.25, 0.3333, 0.5]
+
+[[workspace]]
+index = 3
+output = "OFFICE DISPLAY SERIAL"
+layout.extent_presets = [0.2, 0.25, 0.3333, 0.5]
+
+[[workspace]]
+index = 4
+output = "OFFICE DISPLAY SERIAL"
+layout.extent_presets = [0.2, 0.25, 0.3333, 0.5]
+
+[[workspace]]
+index = 5
+output = "OFFICE DISPLAY SERIAL"
+layout.extent_presets = [0.2, 0.25, 0.3333, 0.5]
+
+[[workspace]]
+index = 6
+output = "OFFICE DISPLAY SERIAL"
+layout.extent_presets = [0.2, 0.25, 0.3333, 0.5]
+
+[[workspace]]
+index = 7
+output = "OFFICE DISPLAY SERIAL"
+layout.extent_presets = [0.2, 0.25, 0.3333, 0.5]
+
+[[workspace]]
+index = 8
+output = "OFFICE DISPLAY SERIAL"
+layout.extent_presets = [0.2, 0.25, 0.3333, 0.5]
+
+[[workspace]]
+index = 9
+output = "OFFICE DISPLAY SERIAL"
+layout.extent_presets = [0.2, 0.25, 0.3333, 0.5]
+
+# Lake ROG (machine-work-lake.toml + output-lake.toml)
+[output."LAKE DISPLAY SERIAL"]
+scale = 1.25
+hdr = "auto"
+layout.scrolling.default_extent_fraction = 0.5
+
+[[window_rule]]
+match.output = "^LAKE DISPLAY SERIAL$"
+match.app_id = "^(com\\.mitchellh\\.ghostty|org\\.wezfurlong\\.wezterm|wezterm|kitty)$"
+default_scrolling_extent = 0.33
+
+[[workspace]]
+index = 1
+output = "LAKE DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 2
+output = "LAKE DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 3
+output = "LAKE DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 4
+output = "LAKE DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 5
+output = "LAKE DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 6
+output = "LAKE DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 7
+output = "LAKE DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 8
+output = "LAKE DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
+
+[[workspace]]
+index = 9
+output = "LAKE DISPLAY SERIAL"
+layout.extent_presets = [0.3333, 0.5, 0.6]
