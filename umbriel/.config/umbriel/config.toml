@@ -87,7 +87,9 @@ zoom = 0.5                     # 0.1-0.75
 # layout.scrolling.center_underfull_strip = false
 
 [include.optional]
-files = ["themes/base.toml", "theme.toml", "~/dotfiles/quake-terminal/quake.toml", "noctalia.toml"]
+files = ["themes/base.toml", "theme.toml", "~/dotfiles/quake-terminal/quake.toml", "noctalia.toml", "~/.config/umbriel-displays/outputs.toml"]
+# Private monitor identities (including serials) live outside the public repo.
+# Use the quoted Config name from `umbriel outputs` as the output table key.
 # base.toml then theme.toml share one documented list-order, so the theme wins
 # regardless of how [include] and [include.optional] interleave. theme.toml is
 # a local, gitignored look-and-feel overlay. Create it from a theme:
